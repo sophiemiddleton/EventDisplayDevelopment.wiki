@@ -2,7 +2,6 @@
 
 Fill in this form to get your FNAL computing account https://fermi.service-now.com/new_acct_request.do . It may take a few weeks. Once ready you should get an email with your account details.
 
-https
 # Downloading this code
 
 To clone this to your current directory:
