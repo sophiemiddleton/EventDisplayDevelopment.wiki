@@ -20,9 +20,12 @@ The Geometry Manager class can be used to take care of all the modular component
 
 Generally, we split the display into Viewer, Scene and Event.
 
-## Who is the intended audience? why are Event Displays important?
+## Who is the intended audience? 
 
 Most of the information we show in an event display can be accessed by both online experts and offline analyst.  A good event display should not, however, require the view to be an "expert." It should be the "top layer" of a robust framework. An Event Display serves as a useful tool for both experts to aid run time monitoring and diagnose issues and for analysts and students to visualize physics events. A professional looking and visually appealing event display framework also serves as useful for outreach to both the public and funding agencies.
 
 
 # Useful References
+
+* TEve : https://root.cern.ch/eve
+* Root TEve Examples : https://root.cern.ch/root/html608/group__tutorial__eve.html
