@@ -29,3 +29,4 @@ Most of the information we show in an event display can be accessed by both onli
 
 * TEve : https://root.cern.ch/eve
 * Root TEve Examples : https://root.cern.ch/root/html608/group__tutorial__eve.html
+* Alice EVE -  a very useful example of a nice TEve based Event Display: https://github.com/alisw/AliRoot/tree/master/EVE/EveBase
