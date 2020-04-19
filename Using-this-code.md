@@ -1,6 +1,6 @@
-# Fermilab Computing Access
+# Mu2e Offline
 
-Fill in this form to get your FNAL computing account https://fermi.service-now.com/new_acct_request.do . It may take a few weeks. Once ready you should get an email with your account details.
+This code is a clone of Mu2e Offline MDC2018 branch. It was placed in this directory to aid collaborative development by me (Sophie Middleton). The main addition from the master/MDC2018 branch is the TEveEventDisplay directory.
 
 # Downloading this code
 
