@@ -6,7 +6,7 @@ The art framework consists of a collection of libraries and a few runtime-config
 
 ## Events and Runs
 
-At the beginning of a Job i.e. the whole load of events you are looking at Art modules runs a ```BeginJob`` function. This sets up any features required by the bulk. 
+At the beginning of a Job i.e. the whole load of events you are looking at Art modules runs a ```BeginJob``` function. This sets up any features required by the bulk. 
 
 At the Run level, the ```Begin Run``` function is called. This sets up anything required on a per run basis.
 
