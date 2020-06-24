@@ -1,0 +1,1 @@
+Each detector also has an associated Shape Class. These allow for an overlay of 2D detector onto the 3D main plot and faciliates 2D projections in adjacent tabs in the GUI. They are optional.
