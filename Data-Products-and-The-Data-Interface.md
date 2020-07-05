@@ -18,4 +18,8 @@ In the TEveEventDisplay a list of collections. This is filled in the Analyze fun
 
 ## Adding a New Product
 
-Within the header file of the Collection Filler is an enum which lists the possible RecoDataProducts. To add a product append it to the end of that list and add a corresponding collection to DataCollection and a corresponding filling instruction to the FillRecoCollection function in the CollectionFiller.cc.
+Within the header file of the Collection Filler is an enum that lists the possible RecoDataProducts. To add a product append it to the end of that list and add a corresponding collection to DataCollection and a corresponding filling instruction to the FillRecoCollection function in the CollectionFiller.cc.
+
+## The Data Interface
+
+There are two types of "data" interface. One for Reco products and One for MC products. This stores the functions associated with drawing each data product and should eventually involve templating.
