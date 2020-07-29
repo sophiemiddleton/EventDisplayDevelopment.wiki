@@ -24,6 +24,9 @@ Generally, we split the display into Viewer, Scene and Event.
 
 Most of the information we show in an event display can be accessed by both online experts and offline analyst.  A good event display should not, however, require the view to be an "expert." It should be the "top layer" of a robust framework. An Event Display serves as a useful tool for both experts to aid run time monitoring and diagnose issues and for analysts and students to visualize physics events. A professional looking and visually appealing event display framework also serves as useful for outreach to both the public and funding agencies.
 
+## Developers
+
+We built this code on top of the Mu2e Offline code. The TEveEventDisplay package is entirely written by Sophie Middleton and Aditi Venkatesh.
 
 # Useful References
 
