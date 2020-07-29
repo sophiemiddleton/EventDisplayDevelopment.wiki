@@ -26,7 +26,7 @@ Most of the information we show in an event display can be accessed by both onli
 
 ## Developers
 
-We built this code on top of the Mu2e Offline code. The TEveEventDisplay package is entirely written by Sophie Middleton and Aditi Venkatesh.
+We built this code on top of the Mu2e Offline code, it has multiple collaborators. The TEveEventDisplay package i.e. the TEveEventDisplay directory is entirely written by Sophie Middleton and Aditi Venkatesh.
 
 # Useful References
 
