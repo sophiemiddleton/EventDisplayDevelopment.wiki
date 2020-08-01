@@ -1,1 +1,1 @@
-Diagrams by A. Venkatesh
+
