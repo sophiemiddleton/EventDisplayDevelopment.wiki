@@ -9,7 +9,7 @@ Fcl files can also be used to run the module. The CallerFcls can be used to disp
 
 Once you have set up your Mu2e environment you can run the TEve display on a chosen FCL and Art combo via:
 
-``` $ mu2e -c CallerExample/fcl_name.fcl ArtExample/art_name.art --nevts 10```
+``` $ mu2e -c CallerExample/fcl_name.fcl art_name.art --nevts 10```
 
 adjust the  ```--nevts``` as you wish.
 
